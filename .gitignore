@@ -1,0 +1,5 @@
+﻿# Ignore everything; only publish the README, the installer and the source zip.
+/*
+!/.gitignore
+!/README.md
+!/setup/
