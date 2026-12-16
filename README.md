@@ -4,11 +4,11 @@ A fast, private, keyboard-first launcher and file search for Windows. Press **Al
 
 Everything runs locally: no network access, no telemetry, no accounts. Seek never executes files itself; it asks Windows to open them, as Explorer would.
 
-**Version:** v0.1.0
+**Version:** v2.0.0
 
 ## Download
 
-**[Download Seek v0.1.0 for Windows (installer, 3.7 MB)](https://github.com/Rohit-1123/Seek/releases/download/v0.1.0/Seek_0.1.0_x64-setup.exe)**
+**[Download Seek v2.0.0 for Windows (installer, 3.6 MB)](https://github.com/Rohit-1123/Seek/releases/download/v2.0.0/Seek_2.0.0_x64-setup.exe)**
 
 Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/Seek/releases).
 
@@ -20,6 +20,7 @@ Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/S
 - Launches Start Menu, Desktop and Store apps.
 - Preview panel and file actions (open, reveal, copy, rename, move, delete to Recycle Bin, favourite).
 - Settings for shortcut, theme, indexing rules and privacy.
+- Drag the search window anywhere; Seek remembers the spot (reset in Settings → Appearance).
 
 ## Architecture
 
@@ -60,7 +61,7 @@ Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/S
 Closing the window does not quit Seek; use the tray icon's **Quit**.
 Data lives in `%APPDATA%\app.seek.desktop`; delete it to wipe everything Seek knows.
 
-**Build from source:** unzip `setup/Seek-v0.1.0-source.zip`, then with Node 20+, Rust (MSVC) and VS C++ Build Tools:
+**Build from source:** unzip `setup/Seek-v2.0.0-source.zip`, then with Node 20+, Rust (MSVC) and VS C++ Build Tools:
 
 ```
 npm install
