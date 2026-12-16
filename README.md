@@ -6,6 +6,12 @@ Everything runs locally: no network access, no telemetry, no accounts. Seek neve
 
 **Version:** v0.1.0
 
+## Download
+
+**[⬇ Download Seek v0.1.0 for Windows (installer, 3.7 MB)](https://github.com/Rohit-1123/Seek/releases/download/v0.1.0/Seek_0.1.0_x64-setup.exe)**
+
+Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/Seek/releases).
+
 ## What it does
 
 - Instant file and folder search across all fixed drives (exact, prefix, substring, fuzzy and typo-tolerant).
@@ -38,7 +44,7 @@ Everything runs locally: no network access, no telemetry, no accounts. Seek neve
 
 ## How to use
 
-**Install:** run `setup/Seek_0.1.0_x64-setup.exe` (Windows 10/11, WebView2 runtime required; included in Windows 11).
+**Install:** download the installer above and run it (WebView2 runtime required; included in Windows 11).
 
 | Key | Action |
 | --- | --- |
