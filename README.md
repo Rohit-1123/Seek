@@ -8,7 +8,7 @@ Everything runs locally: no network access, no telemetry, no accounts. Seek neve
 
 ## Download
 
-**[⬇ Download Seek v0.1.0 for Windows (installer, 3.7 MB)](https://github.com/Rohit-1123/Seek/releases/download/v0.1.0/Seek_0.1.0_x64-setup.exe)**
+**[Download Seek v0.1.0 for Windows (installer, 3.7 MB)](https://github.com/Rohit-1123/Seek/releases/download/v0.1.0/Seek_0.1.0_x64-setup.exe)**
 
 Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/Seek/releases).
 
