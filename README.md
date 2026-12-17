@@ -2,13 +2,13 @@
 
 A fast, private, keyboard-first launcher and file search for Windows. Press **Alt+Space**, type, hit Enter.
 
-Everything runs locally: no telemetry, no accounts. Seek never executes files itself; it asks Windows to open them, as Explorer would. The only network request is the update check, and only when you press "Check for updates" in Settings → About.
+Everything runs locally: no telemetry, no accounts. Seek never executes files itself; it asks Windows to open them, as Explorer would. The only network request is the update check (GitHub). By default Seek checks in the background and notifies you; in Settings → About you can switch to "Install automatically" or "Off" (then only the "Check for updates" button contacts GitHub).
 
-**Version:** v0.3.1
+**Version:** v0.3.2
 
 ## Download
 
-**[Download Seek v0.3.1 for Windows (installer, 4.5 MB)](https://github.com/Rohit-1123/Seek/releases/download/v0.3.1/Seek_0.3.1_x64-setup.exe)**
+**[Download Seek v0.3.2 for Windows (installer, 4.5 MB)](https://github.com/Rohit-1123/Seek/releases/download/v0.3.2/Seek_0.3.2_x64-setup.exe)**
 
 Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/Seek/releases).
 
@@ -21,7 +21,7 @@ Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/S
 - Preview panel and file actions (open, reveal, copy, rename, move, delete to Recycle Bin, favourite).
 - Settings for shortcut, theme, indexing rules and privacy.
 - Drag the search window anywhere; Seek remembers the spot (reset in Settings → Appearance).
-- Update from inside the app: Settings → About → Check for updates.
+- Update notices in the search window and Settings, with optional automatic install (Settings → About).
 
 ## Architecture
 
@@ -62,7 +62,7 @@ Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/S
 Closing the window does not quit Seek; use the tray icon's **Quit**.
 Data lives in `%APPDATA%\app.seek.desktop`; delete it to wipe everything Seek knows.
 
-**Build from source:** unzip `setup/Seek-v0.3.1-source.zip`, then with Node 20+, Rust (MSVC) and VS C++ Build Tools:
+**Build from source:** unzip `setup/Seek-v0.3.2-source.zip`, then with Node 20+, Rust (MSVC) and VS C++ Build Tools:
 
 ```
 npm install
