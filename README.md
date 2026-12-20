@@ -4,11 +4,11 @@ A fast, private, keyboard-first launcher and file search for Windows. Press **Al
 
 Everything runs locally: no telemetry, no accounts. Seek never executes files itself; it asks Windows to open them, as Explorer would. The only network request is the update check (GitHub). By default Seek checks in the background and notifies you; in Settings → About you can switch to "Install automatically" or "Off" (then only the "Check for updates" button contacts GitHub).
 
-**Version:** v0.3.5
+**Version:** v0.3.6
 
 ## Download
 
-**[Download Seek v0.3.5 for Windows (installer)](https://github.com/Rohit-1123/Seek/releases/download/v0.3.5/Seek_0.3.5_x64-setup.exe)**
+**[Download Seek v0.3.6 for Windows (installer)](https://github.com/Rohit-1123/Seek/releases/download/v0.3.6/Seek_0.3.6_x64-setup.exe)**
 
 Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/Seek/releases).
 
@@ -21,7 +21,7 @@ Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/S
 - Preview panel and file actions (open, reveal, copy, rename, copy the file itself, move, delete to Recycle Bin, favourite).
 - Settings for shortcut, theme, indexing rules and privacy, including hiding Seek from screen sharing and recordings.
 - Drag the search window anywhere; Seek remembers the spot (reset in Settings → Appearance).
-- Pin a file to the top of a specific search (Ctrl+K), recent folders on the start screen, a built-in calculator (`(2+3)*4`), and `>` to open commands.
+- Pin a file to the top of a specific search (Ctrl+K), recent folders on the start screen, a built-in calculator (`(2+3)*4`) and unit converter (`5 km in miles`), system commands (`lock`, `sleep`, `empty recycle bin`), drag and drop of results into other apps, and `>` to open commands.
 - Update notices (Windows notification, search-window banner, Settings), with optional automatic install (Settings → About).
 
 ## Architecture
