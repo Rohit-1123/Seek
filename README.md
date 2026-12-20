@@ -4,11 +4,11 @@ A fast, private, keyboard-first launcher and file search for Windows. Press **Al
 
 Everything runs locally: no telemetry, no accounts. Seek never executes files itself; it asks Windows to open them, as Explorer would. The only network request is the update check (GitHub). By default Seek checks in the background and notifies you; in Settings → About you can switch to "Install automatically" or "Off" (then only the "Check for updates" button contacts GitHub).
 
-**Version:** v0.3.6
+**Version:** v0.3.7
 
 ## Download
 
-**[Download Seek v0.3.6 for Windows (installer)](https://github.com/Rohit-1123/Seek/releases/download/v0.3.6/Seek_0.3.6_x64-setup.exe)**
+**[Download Seek v0.3.7 for Windows (installer)](https://github.com/Rohit-1123/Seek/releases/download/v0.3.7/Seek_0.3.7_x64-setup.exe)**
 
 Requires Windows 10/11. All releases: [Releases](https://github.com/Rohit-1123/Seek/releases).
 
